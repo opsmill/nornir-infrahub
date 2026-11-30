@@ -3,6 +3,7 @@ installed:
 - checkpoint
 - critique
 - opsmill
+- reconcile
 settings:
   auto_execute_hooks: true
 hooks:
@@ -118,13 +119,6 @@ hooks:
     prompt: Commit plan changes?
     description: Auto-commit after implementation planning
     condition: null
-  - extension: critique
-    command: speckit.critique.run
-    enabled: true
-    optional: true
-    prompt: Run spec critique before proceeding to tasks?
-    description: Challenges the spec and plan through product and engineering lenses
-    condition: null
   - extension: agent-context
     command: speckit.agent-context.update
     enabled: true
@@ -132,6 +126,14 @@ hooks:
     priority: 10
     prompt: Execute speckit.agent-context.update?
     description: Refresh agent context after planning
+    condition: null
+  - extension: critique
+    command: speckit.critique.run
+    enabled: true
+    optional: true
+    priority: 10
+    prompt: Run spec critique before proceeding to tasks?
+    description: Challenges the spec and plan through product and engineering lenses
     condition: null
   after_tasks:
   - extension: git
@@ -148,6 +150,16 @@ hooks:
     optional: true
     prompt: Commit implementation changes?
     description: Auto-commit after implementation
+    condition: null
+  - extension: reconcile
+    command: speckit.reconcile.run
+    enabled: true
+    optional: true
+    priority: 20
+    prompt: Did implementation surface a discovery the team accepts, or a gap the
+      artifacts should record? Re-run with a feature path and a description of what
+      drifted, e.g. specs/001-feature the screen shipped but is unreachable.
+    description: Amend the feature's spec, plan, and tasks from a gap report
     condition: null
   after_checklist:
   - extension: git
@@ -181,4 +193,16 @@ hooks:
     prompt: Produce a session summary in the feature directory?
     description: Flow-level timeline next to spec.md/plan.md, capturing the handoff
       to the issue tracker.
+    condition: null
+  after_converge:
+  - extension: reconcile
+    command: speckit.reconcile.run
+    enabled: true
+    optional: true
+    priority: 20
+    prompt: Did convergence surface a discovery the team accepts that the artifacts
+      do not record yet? Re-run this command with a feature path and a description
+      of what drifted, e.g. specs/001-feature the endpoint shipped but the plan never
+      declared it.
+    description: Amend the feature's spec, plan, and tasks from a gap report
     condition: null
