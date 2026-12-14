@@ -1,0 +1,130 @@
+.agents/skills/speckit-opsmill-auto/SKILL.md
+  s_39ec35d1cc76ac::t_b3e113a04da8bc 63-68,70,72,74-93
+  s_1f6dfe11dae3e2::t_84f1b65534da48 3,8,19,23,25,27,29,31-37,39,41-45,47,49-50,52-54,56,58,60,62,94-102,104,106,108-111,113,116-120,122
+.agents/skills/speckit-opsmill-extract/SKILL.md
+  s_39ec35d1cc76ac::t_b3e113a04da8bc 111,115-116
+  s_1f6dfe11dae3e2::t_404bfab114c071 8
+.specify/extensions/opsmill/commands/extract.md
+  s_39ec35d1cc76ac::t_b3e113a04da8bc 103,107-108
+.specify/extensions/opsmill/commands/auto.md
+  s_39ec35d1cc76ac::t_b3e113a04da8bc 55-60,62,64,66-85
+  s_1f6dfe11dae3e2::t_7bd281741b3dec 2,11,15,17,19,21,23-29,31,33-37,39,41-42,44-46,48,50,52,54,86-94,96,98,100-103,105,108-112,114
+.agents/skills/speckit-critique-run/SKILL.md
+  s_1f6dfe11dae3e2::t_e954c16dd6aeb7 8
+.agents/skills/speckit-opsmill-implement-chunk/SKILL.md
+  s_1f6dfe11dae3e2::t_bb060cea214fad 1-77
+.agents/skills/speckit-opsmill-implement-report/SKILL.md
+  s_1f6dfe11dae3e2::t_742abe337179bc 1-74
+.agents/skills/speckit-opsmill-implement-review/SKILL.md
+  s_1f6dfe11dae3e2::t_444e30917db69f 1-96
+.agents/skills/speckit-opsmill-implement/SKILL.md
+  s_1f6dfe11dae3e2::t_3154f697457ef9 3,8,19,23,25,27,29,31-33,35,37,39,41,43-45,47,49,51,53,55,57-59,61,63,65,67,69-73,75,77,79,81-83,85,87,89-92,94,100-101,103,105
+.agents/skills/speckit-opsmill-prep-align/SKILL.md
+  s_1f6dfe11dae3e2::t_ad0d1bed43e693 1-71
+.agents/skills/speckit-opsmill-prep-critique/SKILL.md
+  s_1f6dfe11dae3e2::t_dbb560f7fe40cd 1-68
+.agents/skills/speckit-opsmill-prep-realign/SKILL.md
+  s_1f6dfe11dae3e2::t_0e5c5a8c70882d 1-37
+.agents/skills/speckit-opsmill-prep/SKILL.md
+  s_1f6dfe11dae3e2::t_f7a4b1e09e6126 3,8,23,25,27,29,32,35,37,39,41-42,44-46,48,50,52,54,56,58-60,62,64,66,68,70-79,81,83,85,87,89-91,93,95,97-99,101,103,106-109,115-118,122
+.agents/skills/speckit-opsmill-qa/SKILL.md
+  s_1f6dfe11dae3e2::t_e4d338fdbb9fac 8
+.agents/skills/speckit-opsmill-retrospect/SKILL.md
+  s_1f6dfe11dae3e2::t_acfddb53654267 8
+.agents/skills/speckit-opsmill-summary/SKILL.md
+  s_1f6dfe11dae3e2::t_1d2ae029811fca 8
+.agents/skills/speckit-reconcile-run/SKILL.md
+  s_1f6dfe11dae3e2::t_0d7a187fa0d696 1-239
+.gitignore
+  s_1f6dfe11dae3e2::t_0ed60833bb07fc 45-48
+.specify/bundle-catalogs.yml
+  s_1f6dfe11dae3e2::t_56c5c6dda1b2ff 1-8
+.specify/bundle-records.json
+  s_1f6dfe11dae3e2::t_832f4ed2795b73 1-142
+.specify/extension-catalogs.yml
+  s_1f6dfe11dae3e2::t_bcbdc8261887f5 1-18
+.specify/extensions.yml
+  s_1f6dfe11dae3e2::t_1b7219230a0c7e 6,130-137,154-163,197-208
+.specify/extensions/.registry
+  s_1f6dfe11dae3e2::t_12a15c1eb09ba0 22-23,25,30,34,37-42,53-58,63,67-70,80,82-88,93,97-114
+.specify/extensions/opsmill/commands/implement-chunk.md
+  s_1f6dfe11dae3e2::t_53cb91724bba11 1-69
+.specify/extensions/opsmill/commands/implement-report.md
+  s_1f6dfe11dae3e2::t_b668d9ff0c105f 1-66
+.specify/extensions/opsmill/commands/implement-review.md
+  s_1f6dfe11dae3e2::t_2718056ff91092 1-88
+.specify/extensions/opsmill/commands/implement.md
+  s_1f6dfe11dae3e2::t_97977baeadba46 2,11,15,17,19,21,23-25,27,29,31,33,35-37,39,41,43,45,47,49-51,53,55,57,59,61-65,67,69,71,73-75,77,79,81-84,86,92-93,95,97
+.specify/extensions/opsmill/commands/prep-align.md
+  s_1f6dfe11dae3e2::t_c65a9fb4588812 1-63
+.specify/extensions/opsmill/commands/prep-critique.md
+  s_1f6dfe11dae3e2::t_0f274b43c16ebb 1-60
+.specify/extensions/opsmill/commands/prep-realign.md
+  s_1f6dfe11dae3e2::t_b2aadc9d31f508 1-29
+.specify/extensions/opsmill/commands/prep.md
+  s_1f6dfe11dae3e2::t_84643ab82617f9 2,15,17,19,21,24,27,29,31,33-34,36-38,40,42,44,46,48,50-52,54,56,58,60,62-71,73,75,77,79,81-83,85,87,89-91,93,95,98-101,107-110,114
+.specify/extensions/opsmill/extension.yml
+  s_1f6dfe11dae3e2::t_291e9872aeb10f 6,14,34,37-55,58
+.specify/extensions/opsmill/scripts/python/workflow_result.py
+  s_1f6dfe11dae3e2::t_2147fef07400a8 1-261
+.specify/extensions/reconcile/CHANGELOG.md
+  s_1f6dfe11dae3e2::t_e2ef83b0f0be5c 1-365
+.specify/extensions/reconcile/LICENSE
+  s_1f6dfe11dae3e2::t_dbca1e51030ee8 1-21
+.specify/extensions/reconcile/README.md
+  s_1f6dfe11dae3e2::t_07f14143a8fea9 1,3,5,7,9,11,13-25,27-29,32,34,36,38-39,42,44-46,48,50,52,55,58,60,62,64,66,68,70-73,75,77,79,81-85,87,89,91,93-99,101,103
+.specify/extensions/reconcile/commands/reconcile.md
+  s_1f6dfe11dae3e2::t_2beaf4f5a99491 1-620
+.specify/extensions/reconcile/extension.yml
+  s_1f6dfe11dae3e2::t_a850ff782f1364 1-53
+.specify/preset-catalogs.yml
+  s_1f6dfe11dae3e2::t_28feab11edb70b 1-18
+.specify/presets/.registry
+  s_1f6dfe11dae3e2::t_6f949653e193b1 5-10,19-36
+.specify/presets/critique-opsmill/README.md
+  s_1f6dfe11dae3e2::t_950f163f3975ce 7
+.specify/presets/critique-opsmill/preset.yml
+  s_1f6dfe11dae3e2::t_535f66739222ba 6,13
+.specify/presets/reconcile-opsmill/LICENSE
+  s_1f6dfe11dae3e2::t_f18c7c5ad30298 1-21
+.specify/presets/reconcile-opsmill/README.md
+  s_1f6dfe11dae3e2::t_b8b141a9387d5b 1-48
+.specify/presets/reconcile-opsmill/commands/speckit.reconcile.run.md
+  s_1f6dfe11dae3e2::t_20f53c204c6597 1-233
+.specify/presets/reconcile-opsmill/preset.yml
+  s_1f6dfe11dae3e2::t_7cf75e4d6b4875 1-28
+.specify/workflow-catalogs.yml
+  s_1f6dfe11dae3e2::t_b9cbcb5dac4652 1-18
+.specify/workflows/opsmill-auto/workflow.yml
+  s_1f6dfe11dae3e2::t_b81c5d891c9f04 1-40
+.specify/workflows/opsmill-implement/workflow.yml
+  s_1f6dfe11dae3e2::t_7b4f1293f4220d 1-155
+.specify/workflows/opsmill-prep/workflow.yml
+  s_1f6dfe11dae3e2::t_eabca3c796f7d4 1-237
+.specify/workflows/workflow-registry.json
+  s_1f6dfe11dae3e2::t_8c05bd723225ee 11-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f50486eb6c99a6eb11165774f7a9caa016caf7df",
+  "prompts": {},
+  "sessions": {
+    "s_1f6dfe11dae3e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01838f4f-e770-4418-b399-a6f4888cdbe4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Pol Michel <polmichel29@gmail.com>"
+    },
+    "s_39ec35d1cc76ac": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5add2f21-01ee-4d07-9559-2fdb580b4c19",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Benoit Kohler <benoit@opsmill.com>"
+    }
+  }
+}
