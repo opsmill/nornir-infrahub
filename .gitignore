@@ -42,3 +42,7 @@ secrets.yaml
 
 # spec-kit extension download/catalog cache
 .specify/extensions/.cache/
+.specify/workflows/runs/
+.specify/workflows/.cache/
+.specify/presets/.cache/
+.specify/.workflow-install.lock
